@@ -2653,8 +2653,10 @@ a.friend:hover .friend__name {
   }
 }
 
+/* Pas de « both » : une animation d'opacité qui reste en vigueur crée un contexte
+   d'empilement, et la lightbox (z 500) passait sous la nav et la radio fixes. */
 .route-fog {
-  animation: fog-in 0.8s ease both;
+  animation: fog-in 0.8s ease backwards;
 }
 
 @keyframes fog-in {
