@@ -7,6 +7,12 @@
   "friends": [],
   "articles": [
     {
+      "url": "https://www.dazed.me/music/meet-the-music-collective-getting-delusional",
+      "title": "Meet the music collective getting delusional",
+      "source": "Dazed MENA",
+      "image": "https://www.dazed.me/cloud/2026/12/22/DSC04006-scaled.jpg"
+    },
+    {
       "title": "Dans mon peignoir, j’attends la fin du monde",
       "source": "mat3amclub",
       "date": "28 nov. 2024 – 10 janv. 2025",
@@ -25,11 +31,6 @@
       "excerpt_en": "Chahid El Batti’s first solo show, curated by Jade Saber and presented at the launch night of mat3amclub.",
       "image": "/friends/press/faire-niyya-fer.webp",
       "url": "https://mat3amclub.com/events/faire-niyya-fer/"
-    },
-    {
-      "url": "https://www.dazed.me/music/meet-the-music-collective-getting-delusional",
-      "title": "Meet the music collective getting delusional",
-      "source": "Dazed MENA"
     }
   ]
 }
